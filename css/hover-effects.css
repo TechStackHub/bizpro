@@ -1,0 +1,88 @@
+/* Hover effect for the 'Create your account' button in pricing section */
+.btn-create-account:hover {
+  background: #232946 !important;
+  color: #fff !important;
+  box-shadow: 0 4px 24px rgba(41,128,185,0.13);
+  transform: translateY(-2px) scale(1.04);
+  transition: background .2s, color .2s, box-shadow .2s, transform .2s;
+}
+/* Additional hover effects for pricing and FAQ sections */
+
+.pricing-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 8px 32px rgba(41,128,185,0.18);
+}
+
+.pricing-card .btn:hover {
+  background: #232946 !important;
+  color: #fff !important;
+}
+
+.faq-item:hover {
+  background: #eaf6f3;
+  box-shadow: 0 2px 16px rgba(41,128,185,0.09);
+  cursor: pointer;
+}
+
+.faq-item h6 {
+  transition: color .2s;
+}
+
+.faq-item:hover h6 {
+  color: #1abc9c !important;
+}
+
+.faq-item p {
+  transition: color .2s;
+}
+
+.faq-item:hover p {
+  color: #232946 !important;
+}
+/* Custom hover effects for BizPro landing page */
+
+/* Service cards hover */
+#services .col-md-3 > div:hover {
+  transform: translateY(-10px) scale(1.04);
+  box-shadow: 0 8px 32px rgba(41,128,185,0.18);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+#services .col-md-3 > div {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Portfolio cards hover */
+#portfolio .col-md-4 > div:hover {
+  transform: translateY(-10px) scale(1.04);
+  box-shadow: 0 8px 32px rgba(41,128,185,0.18);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+#portfolio .col-md-4 > div {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Hero button hover */
+#home .btn-lg:hover {
+  background: #2980b9 !important;
+  color: #fff !important;
+  box-shadow: 0 4px 24px rgba(41,128,185,0.18);
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+
+/* Contact button hover */
+#contact .btn-lg:hover {
+  background: #f39c12 !important;
+  color: #fff !important;
+  box-shadow: 0 4px 24px rgba(243,156,18,0.18);
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+
+/* About image hover */
+#about img:hover {
+  box-shadow: 0 8px 32px rgba(41,128,185,0.18);
+  transform: scale(1.03);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+#about img {
+  transition: box-shadow 0.2s, transform 0.2s;
+}
